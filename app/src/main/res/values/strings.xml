@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pokédex</string>
+
+    <!-- Barra y menú -->
+    <string name="accion_recargar">Actualizar datos</string>
+    <string name="accion_limpiar_cache">Borrar datos guardados</string>
+    <string name="cache_limpiada">Se borraron %1$d archivos guardados</string>
+
+    <!-- Filtros -->
+    <string name="hint_busqueda">Nombre o número</string>
+    <string name="etiqueta_tipo">Tipo</string>
+    <string name="etiqueta_pokemon">Pokémon</string>
+    <string name="todos_los_tipos">Todos los tipos</string>
+    <string name="boton_buscar">Buscar</string>
+    <string name="boton_limpiar">Limpiar</string>
+    <plurals name="resultados">
+        <item quantity="one">%d resultado</item>
+        <item quantity="many">%d resultados</item>
+        <item quantity="other">%d resultados</item>
+    </plurals>
+
+    <!-- Spinner -->
+    <string name="selecciona_pokemon">Selecciona un Pokémon</string>
+    <string name="cargando">Cargando…</string>
+    <string name="sin_datos">Sin datos</string>
+    <string name="sin_resultados">Sin coincidencias</string>
+    <string name="espera_carga">Espera a que termine la descarga</string>
+    <string name="formato_seleccion">%1$s  %2$s</string>
+
+    <!-- Estado de la carga y de la caché -->
+    <string name="estado_descargando">Descargando la Pokédex de WikiDex…</string>
+    <string name="estado_actualizado">%1$d Pokémon · actualizado ahora</string>
+    <string name="estado_cache">%1$d Pokémon · guardados %2$s</string>
+    <string name="estado_cache_actualizando">%1$d Pokémon · guardados %2$s · actualizando…</string>
+    <string name="estado_sin_conexion">Sin conexión. Se muestran %1$d Pokémon guardados %2$s</string>
+    <string name="estado_error">No se pudo descargar la Pokédex: %1$s</string>
+    <string name="reintentar">Reintentar</string>
+    <string name="hace_un_momento">hace un momento</string>
+
+    <!-- Ficha -->
+    <string name="cargando_descripcion">Cargando descripción…</string>
+    <string name="sin_descripcion">WikiDex no tiene descripción para este Pokémon.</string>
+    <string name="error_detalle">No se pudo cargar la ficha: %1$s</string>
+    <string name="ver_en_wikidex">Ver en WikiDex</string>
+    <string name="cerrar">Cerrar</string>
+    <string name="sin_navegador">No hay navegador para abrir el enlace</string>
+    <string name="imagen_pokemon">Imagen del Pokémon</string>
+    <string name="creditos">Datos e imágenes: WikiDex (wikidex.net) · textos bajo licencia CC BY-SA 3.0</string>
+</resources>

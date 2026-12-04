@@ -1,0 +1,4 @@
+<resources>
+    <!-- Material 3 (claro/oscuro automático). Material You se activa en PokedexApp. -->
+    <style name="Theme.Pokedex" parent="Theme.Material3.DayNight.NoActionBar" />
+</resources>
